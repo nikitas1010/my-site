@@ -1,3 +1,7 @@
+# my-site
+
+Personal homepage built with Hono on Cloudflare Workers.
+
 ```txt
 npm install
 npm run dev
